@@ -1,6 +1,0 @@
-@Przychodnia_HostAddress = http://localhost:5130
-
-GET {{Przychodnia_HostAddress}}/weatherforecast/
-Accept: application/json
-
-###
